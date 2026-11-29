@@ -22,7 +22,7 @@ title: Wydrowy nurt
 email: wydra@nurt.com
 description: >- # this means to ignore newlines until "baseurl:"
   To jest testowa strona testowej strony
-baseurl: "/" # the subpath of your site, e.g. /blog
+baseurl: "/Nurt/" # the subpath of your site, e.g. /blog
 url: "/" # the base hostname & protocol for your site, e.g. http://example.com
 header_text: "Wydrzy nurt, wydra w nurcie"
 footer_text: "Prawa autorskie zastrzeżone, Wydra 2026"
