@@ -31,7 +31,8 @@ avatar: "logowydra.png"
 
 
 # Build settings
-theme: Type-on-Strap
+remote_theme: sylhare/Type-on-Strap
+#theme: Type-on-Strap
 post_navigation: true
 #paginate: 10
 #paginate_path: "blog/page:num"
