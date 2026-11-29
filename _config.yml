@@ -26,7 +26,7 @@ baseurl: "/Nurt/" # the subpath of your site, e.g. /blog
 url: "/" # the base hostname & protocol for your site, e.g. http://example.com
 header_text: "Wydrzy nurt, wydra w nurcie"
 footer_text: "Prawa autorskie zastrzeżone, Wydra 2026"
-avatar: "/assets/img/logowydra.png"
+avatar: "/docs/assets/img/logowydra.png"
 
 
 
