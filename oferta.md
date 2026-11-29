@@ -21,7 +21,7 @@ Każde spotkanie dopasowuję do potrzeb grupy, placówki lub rodziny.
 
 Bajkoterapia w praktyce, wspieranie emocji w grupie, komunikacja z rodzicami.
 
-[Zapytaj o termin](/kontakt/)
+[Zapytaj o termin](Nurt/kontakt/)
 
 ---
 
@@ -31,7 +31,7 @@ Bajkoterapia w praktyce, wspieranie emocji w grupie, komunikacja z rodzicami.
 
 Kameralne spotkania z opowieścią, rysunkiem i rozmową.
 
-[Zapytaj o termin](/kontakt/)
+[Zapytaj o termin](Nurt/kontakt/)
 
 ---
 
@@ -41,4 +41,4 @@ Kameralne spotkania z opowieścią, rysunkiem i rozmową.
 
 Wsparcie w konkretnej sytuacji wychowawczej lub szkolnej.
 
-[Zapytaj o termin](/kontakt/)
+[Zapytaj o termin](Nurt/kontakt/)
