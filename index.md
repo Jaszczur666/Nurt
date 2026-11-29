@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "home"
+title: "Nurt"
 ---
 
 Tu jest początek nurtu. Nurt wypływa stąd
