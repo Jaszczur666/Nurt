@@ -1,5 +1,4 @@
 
 # O nas
 
-test
-!Image[portret-ukulele.png]
+![Portret z ukulele](portret-ukulele.jpg "Portret")
