@@ -1,4 +1,5 @@
 
+
 # O nas
 
-![Portret z ukulele](portret-ukulele.jpg "Portret")
+![Portret z ukulele](/assets/images/portret-ukulele.jpg "Portret")
