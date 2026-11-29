@@ -1,0 +1,50 @@
+.title-padder {
+  padding: $title-padding;
+}
+
+h1.title {
+  padding: 0.5em 0;
+  font-family: "Big Shoulders", sans-serif;
+  font-weight: 900;
+  font-optical-sizing: auto;
+  color: red;
+}
+
+h1{
+  padding: 0.5em 0;
+  font-family: "Big Shoulders", sans-serif;
+  font-weight: 900;
+  font-optical-sizing: auto;
+  color: blue;
+}
+
+
+h2{
+  padding: 0.5em 0;
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-weight: 400; 
+  font-optical-sizing: auto;
+  color: green;
+}
+
+.topanchor {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-weight: 400; 
+  font-optical-sizing: auto;
+  color: green;
+}
+
+.topanchor2 {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-weight: 400; 
+  font-optical-sizing: auto;
+  color: gray;
+}
+
+.subtitle {
+  font-weight: normal;
+  margin-top: 5px;
+}
