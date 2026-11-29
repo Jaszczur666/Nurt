@@ -1,6 +1,58 @@
 ---
 title: O mnie
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 O mnie
 
-test obrazkufff
+test obrazkufff (portret-ukulele.jpg)
