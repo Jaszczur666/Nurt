@@ -1,11 +1,10 @@
 ---
 layout: "page"
+title: "O nas"
 ---
-# O nas
 
-![Portret z ukulele](/Nurt/docs/assets/img/portret-ukulele.jpg "Portret")
+# Nie trzeba płynąć pod prąd.
 
-# Nie trzeba płynąć pod prąd.Wystarczy odnaleźć własny nurt.
 ## Wystarczy odnaleźć własny nurt.
 
 O mnie, o drodze, która doprowadziła mnie do NURT, i o tym, dlaczego tak ważne jest dla mnie uważne poznawanie drugiego człowieka.
