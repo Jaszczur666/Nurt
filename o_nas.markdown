@@ -13,7 +13,7 @@ NURT wyrósł z moich doświadczeń, zainteresowań i przekonania, że każdy cz
 
 W NURT tworzę przestrzeń do takiego właśnie odkrywania. Bliskie jest mi uważne poznawanie drugiego człowieka, dostrzeganie jego możliwości i szukanie potencjału tam, gdzie czasem trudno go od razu zauważyć. Nie interesuje mnie dopasowywanie wszystkich do jednego wzorca. Bardziej fascynuje mnie to, co sprawia, że każdy z nas myśli, czuje i odkrywa świat na swój własny sposób. Jestem przekonana, że granice naszych możliwości często zaczynają się tam, gdzie kończy się nasza wyobraźnia. Dlatego w NURT zachęcam, by myśleć inaczej, pytać odważniej i nie bać się płynąć własnym nurtem.
 
-![Portret Ani na tle zimowego krajobrazu z nałożoną grafiką fal i słońca](/Nurt/docs/assets/img/o-mnie-nurt.jpg)
+![Portret Ani na tle zimowego krajobrazu z nałożoną grafiką fal i słońca](/Nurt/docs/assets/img/o-mnie-nurt.jpg){: style="float: right"}
 
 # WYDRA UCZY UWAŻNOŚCI
 
